@@ -1,5 +1,5 @@
-
-# 🤖 AI.duino - KI-Assistent für Arduino IDE
+![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back.png)
+# 🤖 AI.duino - AI Assistant for Arduino IDE
 
 AI.duino integriert Claude und ChatGPT direkt in die Arduino IDE für intelligente Code-Unterstützung.
 
@@ -29,18 +29,23 @@ Bei der Nutzung kopierst du die Fehlermeldung aus dem Arduino-Ausgabefenster.
 
 #### Windows
 ```
-install_aiduino.bat als Administrator ausführen
+aiduino_windows.bat als Administrator ausführen
 ```
 
-#### Linux/macOS
+#### Linux
 ```bash
-chmod +x install_aiduino.sh
-./install_aiduino.sh
+chmod +x aiduino_linux.sh
+./aiduino_linux.sh
+```
+#### macOS
+```bash
+chmod +x aiduino_macos.sh
+./aiduino_macos.sh
 ```
 
-### Manuell
+### Manuelle Installation
 
-Kopiere den vorbereiteten `aiduino` Ordner in das Plugin-Verzeichnis der Arduino IDE:
+Kopiere den vorbereiteten Ordner `aiduino` in das Plugin-Verzeichnis der Arduino IDE:
 
 #### Windows
 ```
@@ -74,7 +79,7 @@ aiduino/
 
 1. Code in der Arduino IDE markieren
 2. Rechtsklick → `AI.duino` → Gewünschte Funktion
-3. Alternativ: `Strg+Shift+C` (Windows/Linux) oder `Cmd+Shift+C` (Mac)
+3. Alternativ: `Strg+Shift+C` (Windows/Linux) oder `Cmd+Shift+C` (Mac) oder den `AI.duino`-button unten drücken.  
 
 ### Fehler erklären
 1. Code kompilieren und Fehlermeldung im Ausgabefenster finden
@@ -89,40 +94,3 @@ Benötigt wird ein API Key von:
 - ChatGPT: https://platform.openai.com/api-keys
 
 Der Key wird lokal gespeichert und nicht übertragen.
-
-## Beispiel
-
-**Original:**
-```cpp
-void loop() {
-  digitalWrite(13, HIGH);
-  delay(1000);
-  digitalWrite(13, LOW);
-  delay(1000);
-}
-```
-
-**Optimiert:**
-```cpp
-unsigned long previousMillis = 0;
-const long interval = 1000;
-bool ledState = false;
-
-void loop() {
-  unsigned long currentMillis = millis();
-  
-  if (currentMillis - previousMillis >= interval) {
-    previousMillis = currentMillis;
-    ledState = !ledState;
-    digitalWrite(13, ledState);
-  }
-}
-```
-
-## Lizenz
-
-Apache License 2.0
-
----
-
-Entwickelt von Monster Maker
