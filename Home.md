@@ -1,7 +1,7 @@
 ![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back.png)
 # 🤖 AI.duino - AI Assistant for Arduino IDE
 
-AI.duino integriert Claude, ChatGPT und seit V1.1 Gemini direkt in die Arduino IDE für intelligente Code-Unterstützung. 
+AI.duino integriert Claude, ChatGPT, Gemini und Mistralk direkt in die Arduino IDE für intelligente Code-Unterstützung. 
 Weitere KI-Modelle werden folgen. 
 
 ## Features
@@ -94,5 +94,6 @@ Benötigt wird ein API Key von:
 - Claude: https://console.anthropic.com/api-keys
 - ChatGPT: https://platform.openai.com/api-keys
 - Gemini: https://aistudio.google.com/app/apikey
+- Mistral: https://console.mistral.ai/
 
 Der Key wird lokal gespeichert und nicht übertragen.
