@@ -1,5 +1,5 @@
 ![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back.png)
-# 🤖 AI.duino - AI Assistant for Arduino IDE
+# 🤖 AI.duino - KI-Assistent für die Arduino IDE 2.X
 
 AI.duino integriert Claude, ChatGPT, Gemini und Mistralk direkt in die Arduino IDE für intelligente Code-Unterstützung. 
 Weitere KI-Modelle werden folgen. 
