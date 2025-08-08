@@ -105,3 +105,6 @@ Benötigt wird ein API Key von:
 - Mistral: https://console.mistral.ai/
 
 Der Key wird lokal gespeichert und nicht übertragen.
+
+## Mitmachen
+Das wäre schön, es gibt einiges zu tun: [hier](Mitmachen)  
