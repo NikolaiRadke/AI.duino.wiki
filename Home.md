@@ -8,7 +8,7 @@ Weitere KI-Modelle werden folgen.
 
 ### Unterstützte Sprachen
 Das Plugin verwendet die in den IDE Einstellungen ausgewählte Sprache. Unterstützt werden: *en, de, fr, it, es, tr, pl, po, el, nl, cs*.
-Nein, ich spreche nicht alle diese Sprachen. Die Sprachdateien wurden von Claude Opus 4.1 erstellt.
+Nein, ich spreche nicht alle diese Sprachen. Die Sprachdateien wurden von Claude Opus 4.1 erstellt. 
 
 ### Code-Optimierung
 Wandelt blockierenden Code in non-blocking Varianten um. Beispiel: `delay()` wird durch `millis()`-basierte Implementierungen ersetzt.
