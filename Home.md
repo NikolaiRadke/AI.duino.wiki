@@ -6,6 +6,10 @@ Weitere KI-Modelle werden folgen.
 
 ## Features
 
+### Unterstützte Sprachen
+Das Plugin verwendet die in den IDE Einstellungen ausgewählte Sprache. Unterstützt werden: *en, de, fr, it, es, tr, pl, po, el, nl, cs*.
+Nein, ich spreche nicht alle diese Sprachen. Die Sprachdateien wurden von Claude Opus 4.1 erstellt.
+
 ### Code-Optimierung
 Wandelt blockierenden Code in non-blocking Varianten um. Beispiel: `delay()` wird durch `millis()`-basierte Implementierungen ersetzt.
 
@@ -28,20 +32,22 @@ Bei der Nutzung kopierst du die Fehlermeldung aus dem Arduino-Ausgabefenster.
 
 ### Automatisch (empfohlen)
 
+Es wird das ZIP-Archiv *aiduino-X.X.X.up* im selben Ordner mit dem entsprechenden Installer benötigt.
+
 #### Windows
 ```
-aiduino_windows.bat als Administrator ausführen
+install_aiduino_windows.bat als Administrator ausführen
 ```
 
 #### Linux
 ```bash
 chmod +x aiduino_linux.sh
-./aiduino_linux.sh
+./install_aiduino_linux.sh
 ```
 #### macOS
 ```bash
 chmod +x aiduino_macos.sh
-./aiduino_macos.sh
+./install_aiduino_macos.sh
 ```
 
 ### Manuelle Installation
@@ -79,7 +85,7 @@ aiduino/
 ## Verwendung
 
 1. Code in der Arduino IDE markieren
-2. Rechtsklick → `AI.duino` → Gewünschte Funktion
+2. Rechtsklick → `AI.duino` → Gewünschte Funktion im Menü oben auswählen
 3. Alternativ: `Strg+Shift+C` (Windows/Linux) oder `Cmd+Shift+C` (Mac) oder den `AI.duino`-button unten drücken.  
 
 ### Fehler erklären
