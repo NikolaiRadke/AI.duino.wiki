@@ -28,6 +28,9 @@ Bei der Nutzung kopierst du die Fehlermeldung aus dem Arduino-Ausgabefenster.
 - Hardware-Diagnose bei typischen Problemen
 - Timing-Analyse
 
+![Screenshot 1](http://www.nikolairadke.de/aiduino/aiduino_screenshot_1.png)
+![Screenshot 2](http://www.nikolairadke.de/aiduino/aiduino_screenshot_2.png)
+
 ## Installation
 
 ### Automatisch (empfohlen)
