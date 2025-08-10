@@ -22,6 +22,9 @@ Fügt sinnvolle Kommentare zu bestehendem Code hinzu.
 Erklärt Compiler-Fehlermeldungen und bietet konkrete Lösungsvorschläge. 
 Bei der Nutzung kopierst du die Fehlermeldung aus dem Arduino-Ausgabefenster.
 
+### Direkte KI Frage
+Beantwortet eine Frage mit oder ohne markiertem Code. Kontext-bezogenes Weiterfragen ist möglich.
+
 ### Debug-Unterstützung
 - Analyse von Serial Monitor Ausgaben
 - Hardware-Diagnose bei typischen Problemen
