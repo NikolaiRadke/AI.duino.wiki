@@ -81,6 +81,10 @@ Der `aiduino` Ordner muss folgende Struktur haben:
 aiduino/
 ├── extension/
 │   ├── package.json
+|   ├── locales/
+|   |   ├── cs.json
+|   |   ├── de.json
+|   |   └── ...
 │   └── out/
 │       └── extension.js
 ├── extension.vsixmanifest
