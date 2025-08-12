@@ -30,8 +30,8 @@ Beantwortet eine Frage mit oder ohne markiertem Code. Kontext-bezogenes Weiterfr
 - Hardware-Diagnose bei typischen Problemen
 - Timing-Analyse
 
-![Screenshot 1](http://www.nikolairadke.de/aiduino/aiduino_screenshot_1.png)
-![Screenshot 2](http://www.nikolairadke.de/aiduino/aiduino_screenshot_2.png)
+![Screenshot 1](http://www.nikolairadke.de/aiduino/aiduino_screenshot_1_2.png)
+![Screenshot 2](http://www.nikolairadke.de/aiduino/aiduino_screenshot_2_2.png)
 
 ## Installation
 
