@@ -82,13 +82,12 @@ aiduino/
 ├── extension/
 │   ├── package.json
 |   ├── locales/
-|   |   ├── cs.json
+|   |   ├── es.json
 |   |   ├── de.json
 |   |   └── ...
 │   └── out/
 │       └── extension.js
-├── extension.vsixmanifest
-└── LICENSE
+└── extension.vsixmanifest
 ```
 
 ## Verwendung
