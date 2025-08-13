@@ -104,12 +104,15 @@ aiduino/
 ## API Keys
 
 Benötigt wird ein API Key von:
-- Claude: https://console.anthropic.com/api-keys
-- ChatGPT: https://platform.openai.com/api-keys
-- Gemini: https://aistudio.google.com/app/apikey
-- Mistral: https://console.mistral.ai/
+- Claude: https://console.anthropic.com
+- ChatGPT: https://platform.openai.com/
+- Gemini: https://makersuite.google.com
+- Mistral: https://console.mistral.ai
+- Perplexity: https://www.perplexity.ai/settings/api
+- Cohere: https://dashboard.cohere.a
+- Croq: https://dashboard.cohere.ai
 
-Der Key wird lokal gespeichert und nicht übertragen.
+Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
 ## Mitmachen
 Das wäre schön, es gibt einiges zu tun: [hier](Mitmachen)  
