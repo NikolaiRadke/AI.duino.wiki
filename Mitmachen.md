@@ -9,3 +9,6 @@ Natürlich gibt es unzählige Möglichkeiten, AI.duino zu verbessern. Wer mag, k
 * Mistral testen
 * ChatGPT testen
 * Cohere testen
+* Perplexity testen
+* Vertex testen
+* Hugging Face testen
