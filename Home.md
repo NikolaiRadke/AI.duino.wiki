@@ -1,7 +1,7 @@
 ![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back.png)
 # 🤖 AI.duino - KI-Assistent für die Arduino IDE 2.X
 
-AI.duino integriert **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere und Croq** direkt in die Arduino IDE für intelligente Code-Unterstützung. Das jeweils neueste Modell wird dabei verwendet.   
+AI.duino integriert **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere, Croq, Vertex und Hugging Face** direkt in die Arduino IDE für intelligente Code-Unterstützung. Das jeweils neueste Modell wird dabei verwendet.   
 
 ## Features
 
