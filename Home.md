@@ -77,16 +77,16 @@ C:\Program Files\Arduino IDE\resources\app\plugins\
 
 Der `aiduino` Ordner muss folgende Struktur haben:
 ```
-aiduino/
-├── extension/
-│   ├── package.json
-|   ├── locales/
-|   |   ├── es.json
-|   |   ├── de.json
-|   |   └── ...
-│   └── out/
-│       └── extension.js
-└── extension.vsixmanifest
+aiduino/"
+├── extension/"
+│   ├── out/"
+│   │   ├── extension.js"
+│   │   ├── core/"
+│   │   ├── utils/"
+│   │   ├── features/"
+│   │   └── config/"
+│   └── locales/"
+└── extension.vsixmanifest"
 ```
 
 ## Verwendung
@@ -111,6 +111,8 @@ Benötigt wird ein API Key von:
 - Perplexity: https://www.perplexity.ai/settings/api
 - Cohere: https://dashboard.cohere.a
 - Croq: https://dashboard.cohere.ai
+- Vertex: https://console.cloud.google.com/vertex-ai
+- Hugging Face: https://huggingface.co/settings/tokens
 
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
