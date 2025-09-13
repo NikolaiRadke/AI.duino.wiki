@@ -81,6 +81,7 @@ C:\Program Files\Arduino IDE\resources\app\plugins\
 Der `aiduino` Ordner muss folgende Struktur haben:
 ```
 aiduino/
+├── icons/
 ├── extension/
 │   ├── out/
 │   │   ├── extension.js
@@ -97,7 +98,9 @@ aiduino/
 
 1. Code in der Arduino IDE markieren
 2. Rechtsklick → `AI.duino` → Gewünschte Funktion im Menü oben auswählen
-3. Alternativ: `Strg+Shift+C` (Windows/Linux) oder `Cmd+Shift+C` (Mac) oder den `AI.duino`-button unten drücken.  
+* `Strg+Shift+C` (Windows/Linux) oder `Cmd+Shift+C` (Mac) 
+* Den `AI.duino`-button unten drücken
+* Den AI-Button der Sidebar drücken
 
 ### Fehler erklären
 1. Code kompilieren und Fehlermeldung im Ausgabefenster finden
