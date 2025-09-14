@@ -39,7 +39,8 @@ Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügba
 
 ### Automatisch (empfohlen)
 
-Es wird das ZIP-Archiv *aiduino-X.X.X.up* im selben Ordner mit dem entsprechenden Installer benötigt.
+Es wird die VSIX-Datei *aiduino.vsix* im selben Ordner mit dem entsprechenden Installer benötigt. Der installer installiert das Plugin 
+im Benutzerverzeichnis. Soll es im Programmverzeichnis installiert werden, siehe *Manuelle installation*. 
 
 #### Windows
 ```
@@ -48,12 +49,12 @@ install_aiduino_windows.bat als Administrator ausführen
 
 #### Linux
 ```bash
-chmod +x aiduino_linux.sh
+chmod +x install_aiduino_linux.sh
 ./install_aiduino_linux.sh
 ```
 #### macOS
 ```bash
-chmod +x aiduino_macos.sh
+chmod +x install_aiduino_macos.sh
 ./install_aiduino_macos.sh
 ```
 
