@@ -42,7 +42,7 @@ Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügba
 Es wird die VSIX-Datei *aiduino.vsix* im selben Ordner mit dem entsprechenden Installer benötigt. Der installer installiert das Plugin 
 im Benutzerverzeichnis. Soll es im Programmverzeichnis installiert werden, siehe *Manuelle installation*. 
   
-**Hinweis:** Wudre zuvor eine andere Version des Plugins im Arduino-Programmverzeichnis installiert, muss diese erst entfernt werden.  
+**Hinweis:** Wurde zuvor eine andere Version des Plugins im Arduino-Programmverzeichnis installiert, muss diese erst entfernt werden.  
   
 #### Windows
 ```
