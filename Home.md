@@ -113,6 +113,12 @@ aiduino/
 
 ## API Keys
 
+AI.duino kommuniziert mit den KIs über deren APIs. Es ist unmöglich, auf das Webinterface zuzugreifen,
+daher ist ein API key zwingend **notwendig**. Wer bereits einen monatlich bezahlten Account hat,
+benötigt (*uff*) ebenfalls einen zustätzlichen Key für etwa 5$, was aber wirklich sehr lange reicht.  
+  
+Zum Testen eignen sich **Groq** und **Gemini**: Sie bieten ein freies Kontingent zur API-Nutzung gratis.  
+  
 Benötigt wird ein API Key von:
 - Claude: https://console.anthropic.com
 - ChatGPT: https://platform.openai.com
