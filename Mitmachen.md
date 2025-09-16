@@ -11,3 +11,4 @@ Natürlich gibt es unzählige Möglichkeiten, AI.duino zu verbessern. Wer mag, k
 * Perplexity testen
 * Vertex testen
 * Hugging Face testen
+* Überhaupt alles testen
