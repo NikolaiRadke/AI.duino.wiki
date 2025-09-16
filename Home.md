@@ -84,14 +84,15 @@ C:\Program Files\Arduino IDE\resources\app\plugins\
 Der `aiduino` Ordner muss folgende Struktur haben:
 ```
 aiduino/
-├── icons/
+├── icons/ 
 ├── extension/
 │   ├── out/
 │   │   ├── extension.js
 │   │   ├── core/
 │   │   ├── utils/
 │   │   ├── features/
-│   │   └── config/
+│   │   ├── config/
+|   |   |   └── panels/
 │   ├── locales/
 |   └── package.json
 └── extension.vsixmanifest
