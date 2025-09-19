@@ -7,7 +7,7 @@ AI.duino integriert **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere, Croq
 
 ### Unterstützte Sprachen
 Das Plugin verwendet die in den IDE Einstellungen ausgewählte Sprache. Unterstützt werden:  
-**bg, bs, cs, da, de, el, en, es, et, fi, fr, hr, hu, it, ja, ko, lt, lvl, mk, nl, no, pl, pt, ro, sk, sl, sq, sr, sv, tr, uk, zh**.    
+**bg, bs, cs, da, de, el, en, es, et, fi, fr, hr, hu, is, it, ja, ko, lt, lvl, mk, mt, nl, no, pl, pt, ro, sk, sl, sq, sr, sv, tr, uk, zh**.    
 Mehr Sprachen werden folgen. Nein, ich spreche nicht alle diese Sprachen. Die Sprachdateien wurden von Claude Opus 4.1 erstellt. Eigene Sprachen können leicht ergänzt werden, einfach eine entprechende xx.json im Order ```locales/``` erstellen.
 
 ### Code-Optimierung
