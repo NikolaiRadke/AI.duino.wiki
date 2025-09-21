@@ -34,8 +34,10 @@ Beantwortet eine Frage mit oder ohne markiertem Code. Kontext-bezogenes Weiterfr
 ### Auto-update
 Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügbar sind. Das geschieht wöchentlich.  
 
-![Screenshot 1](http://www.nikolairadke.de/aiduino/aiduino_screenshot_1_2.png)
-![Screenshot 2](http://www.nikolairadke.de/aiduino/aiduino_screenshot_2_2.png)
+## Screenshots
+
+![Screenshot 1](http://www.nikolairadke.de/aiduino/aiduino_screenshot_1_3.png)
+![Screenshot 2](http://www.nikolairadke.de/aiduino/aiduino_screenshot_2_3.png)
 
 ## Installation
 
