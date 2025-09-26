@@ -95,6 +95,9 @@ aiduino/
 │   │   ├── core/
 │   │   ├── utils/
 │   │   ├── features/
+│   │   ├── localProviders/
+|   |   |   ├── httpProviders/
+|   |   |   └── processProviders/
 │   │   ├── config/
 |   |   |   └── panels/
 │   ├── locales/
@@ -137,8 +140,8 @@ Benötigt wird ein API Key von:
 
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
-**Claude Code** braucht keinen API Schlüssel, aber den Pfad zum claude Binary. Mit *which claude* (Linux/macOS) oder *where claude* 
-den Pfad anzeigen lassen und in das Dialogfeld kopieren, wenn Claude Code ausgewählt wird.  
+**Lokale Provider** brauchen keinen API Schlüssel. HTTP basierte Provider wie **Ollama** werden automatisch erkannt, prozessbasierte Provider wie **Claude Code** brauchen nur den Pfad zum Binary. Beispiel: Mit *which claude* (Linux/macOS) oder *where claude* 
+den Pfad anzeigen lassen und in das AI.duino-Dialogfeld kopieren, wenn Claude Code ausgewählt wird.   
 
 ## Mitmachen
 Das wäre schön, es gibt einiges zu tun: [hier](Mitmachen)  
