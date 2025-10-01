@@ -32,13 +32,18 @@ Beantwortet eine Frage mit oder ohne markiertem Code. Kontext-bezogenes Weiterfr
 - Hardware-Diagnose bei typischen Problemen
 - Timing-Analyse
 
+### KI Chat
+Mehrfache Chats wie im Browser, nur in die IDE integriert. Der Anbieter kann jederzeit im laufenden Chat gewechselt
+werden. *(>= V2.0.0)*
+
 ### Auto-update
 Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügbar sind. Das geschieht wöchentlich.  
 
 ## Screenshots
 
-![Screenshot 1](http://www.nikolairadke.de/aiduino/aiduino_screenshot_1_3.png)
-![Screenshot 2](http://www.nikolairadke.de/aiduino/aiduino_screenshot_2_3.png)
+![Screenshot 1](http://www.nikolairadke.de/aiduino/screenshot1_800.png)
+![Screenshot 2](http://www.nikolairadke.de/aiduino/screenshot2_800.png)
+![Screenshot 3](http://www.nikolairadke.de/aiduino/screenshot3_800.png)
 
 ## Installation
 
