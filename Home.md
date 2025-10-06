@@ -1,7 +1,7 @@
 ![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back.png)
 # 🤖 AI.duino - KI-Assistent für die Arduino IDE 2.X
 
-AI.duino integriert **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere, Croq, Vertex, Hugging Face** und **Claude Code und Ollama** 
+AI.duino integriert **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere, Croq, Vertex, Hugging Face** und **Claude Code, Codex CLI und Ollama** 
 direkt in die Arduino IDE für intelligente Code-Unterstützung. AI.duino läuft auch mit VS Code. Bitte immer die neueste Version verwenden, um lästigen Bugs zu entgehen.  
 
 ## Features
@@ -137,17 +137,23 @@ Benötigt wird ein API Key von:
 - Claude: https://console.anthropic.com
 - ChatGPT: https://platform.openai.com
 - Gemini: https://makersuite.google.com
-- Mistral: https://console.mistral.ai
-- Perplexity: https://www.perplexity.ai/settings/api
-- Cohere: https://dashboard.cohere.ai
+- Mistral: https://console.mistral.ai (Ungetestet)
+- Perplexity: https://www.perplexity.ai/settings/api (Ungetestet)
+- Cohere: https://dashboard.cohere.ai (Ungetestet)
 - Croq: https://console.groq.com/keys
-- Vertex: https://console.cloud.google.com/vertex-ai
-- Hugging Face: https://huggingface.co/settings/tokens
+- Vertex: https://console.cloud.google.com/vertex-ai (Ungetestet)
+- Hugging Face: https://huggingface.co/settings/tokens (Ungetestet)
 
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
 **Lokale Provider** brauchen keinen API Schlüssel. HTTP basierte Provider wie **Ollama** werden automatisch erkannt, prozessbasierte Provider wie **Claude Code** brauchen nur den Pfad zum Binary. Beispiel: Mit *which claude* (Linux/macOS) oder *where claude* 
 den Pfad anzeigen lassen und in das AI.duino-Dialogfeld kopieren, wenn Claude Code ausgewählt wird.   
+
+Unterstützt werden:
+- Claude Code (Claude Plan Pro): https://www.claude.com/pricing
+- Codex CLI (ChatGPT Plus): https://chatgpt.com/#pricing (Ungetestet)  
+- Ollama: https://ollama.com/
+
 
 ## Mitmachen
 Das wäre schön, es gibt einiges zu tun: [hier](Mitmachen)  
