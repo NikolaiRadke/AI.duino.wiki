@@ -163,6 +163,7 @@ Wurzelverzeichnis mit einigen Erklärdateien
 |   Das Plguinverzeichnis für die manuelle Installation
 └── installer/
     Verschiedene Installer und das VSIX file  
+```
 
 ## Mitmachen
 Das wäre schön, es gibt einiges zu tun: [hier](Mitmachen)  
