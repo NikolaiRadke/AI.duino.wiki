@@ -86,7 +86,7 @@ chmod +x install_aiduino_macos.sh
 ### Manuelle Installation
 
 Allen Dateien und Ordnern Leserechte geben. Kopiere den vorbereiteten Ordner `aiduino` in das Plugin-Verzeichnis der Arduino IDE.
-Der `aiduino` Ordner muss folgende Struktur haben:
+Der Ordner muss folgende Struktur haben:
 ```
 aiduino/
 └── extension/
