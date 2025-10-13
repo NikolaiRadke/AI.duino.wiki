@@ -1,8 +1,8 @@
 ![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back.png)
 # 🤖 AI.duino - KI-Assistent für die Arduino IDE 2.X
 
-AI.duino integriert **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere, Croq, Vertex, Hugging Face** und **Claude Code, Codex CLI und Ollama** 
-direkt in die Arduino IDE für intelligente Code-Unterstützung. AI.duino läuft auch mit VS Code. Bitte immer die neueste Version verwenden, um lästigen Bugs zu entgehen.  
+AI.duino integriert die API Provider **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere, Croq, Vertex, Hugging Face** und lokale **Claude Code, Codex CLI, LM Studio und Ollama** direkt in die Arduino IDE für intelligente Code-Unterstützung. AI.duino läuft auch mit VS Code. 
+Bitte immer die neueste Version verwenden, um lästigen Bugs zu entgehen.  
 
 ## Features
 
@@ -33,11 +33,18 @@ Beantwortet eine Frage mit oder ohne markiertem Code. Kontext-bezogenes Weiterfr
 - Timing-Analyse
 
 ### KI Chat
-Mehrfache Chats wie im Browser, nur in die IDE integriert. Der Anbieter kann jederzeit im laufenden Chat gewechselt
-werden. *(>= V2.0.0)*
+Mehrfache Chats wie im Browser, nur in die IDE integriert mit history-basierter Peristenz. Es kann auch Datei-Kontext
+verwendet werden.  
+
+### Inline Completion
+Die KI macht während der Eingabe Codevorschläge bei Schlüsselwörtern wie ``` Serial. ``` und in Kommentaren, die mit ':' 
+enden.     
+Example: ``` // Lasse die LED dreimal blinken: ```. Anschließend *<Tab>* drücken, um den Vorschlag zu übernehmen. Es kann
+ein anderer Provider für die Inline Completion festgelegt werden, empfohlen wird **Grok**, er ist kostenfrei und sehr schnell.
 
 ### Auto-update
-Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügbar sind. Das geschieht wöchentlich.  
+Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügbar sind. Das geschieht wöchentlich. Ebenso wird
+über neue AI.duino-Versionen informiert.    
 
 ## Screenshots
 
@@ -45,14 +52,20 @@ Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügba
 ![Screenshot 2](http://www.nikolairadke.de/aiduino/screenshot2_800.png)
 ![Screenshot 3](http://www.nikolairadke.de/aiduino/screenshot3_800.png)
 
+## Verwendung
+
+1. Code in der Arduino IDE markieren
+2. Rechtsklick → `AI.duino` → Gewünschte Funktion im Menü oben auswählen
+* `Strg+Shift+C` (Windows/Linux) oder `Cmd+Shift+C` (Mac) 
+* Den `AI.duino`-button unten drücken
+* Den AI-Button der Sidebar drücken
+
 ## Installation
 
 ### Automatisch (empfohlen)
 
 Es wird die VSIX-Datei *aiduino.vsix* im selben Ordner mit dem entsprechenden Installer benötigt. Der installer installiert das Plugin 
 im Benutzerverzeichnis. Soll es im Programmverzeichnis installiert werden, siehe *Manuelle installation*. 
-  
-**Hinweis:** Wurde zuvor eine andere Version des Plugins im Arduino-Programmverzeichnis installiert, muss diese erst entfernt werden.  
   
 #### Windows
 ```
@@ -72,7 +85,24 @@ chmod +x install_aiduino_macos.sh
 
 ### Manuelle Installation
 
-Allen Dateien und Ordnern Leserechte geben. Kopiere den vorbereiteten Ordner `aiduino` in das Plugin-Verzeichnis der Arduino IDE:
+Allen Dateien und Ordnern Leserechte geben. Kopiere den vorbereiteten Ordner `aiduino` in das Plugin-Verzeichnis der Arduino IDE.
+Der `aiduino` Ordner muss folgende Struktur haben:
+```
+aiduino/
+└── extension/
+    ├── icons/ 
+    ├── locales/
+    └── out/
+        ├── config/
+        ├── core/
+        ├── features/
+        |   ├── inlineCompletion/
+        ├── localProviders/
+        |   ├── httpProviders/
+        |   └── processProviders/
+        └── utils/
+            └── panels/
+```
 
 #### Windows
 ```
@@ -90,40 +120,9 @@ C:\Program Files\Arduino IDE\resources\app\plugins\
 # oder
 ~/.local/share/arduino-ide/resources/app/plugins/
 ```
+## Deinstallation
 
-Der `aiduino` Ordner muss folgende Struktur haben:
-```
-aiduino/
-├── icons/ 
-├── extension/
-│   ├── out/
-│   │   ├── extension.js
-│   │   ├── core/
-│   │   ├── utils/
-│   │   ├── features/
-│   │   ├── localProviders/
-|   |   |   ├── httpProviders/
-|   |   |   └── processProviders/
-│   │   ├── config/
-|   |   |   └── panels/
-│   ├── locales/
-|   └── package.json
-└── extension.vsixmanifest
-```
-
-## Verwendung
-
-1. Code in der Arduino IDE markieren
-2. Rechtsklick → `AI.duino` → Gewünschte Funktion im Menü oben auswählen
-* `Strg+Shift+C` (Windows/Linux) oder `Cmd+Shift+C` (Mac) 
-* Den `AI.duino`-button unten drücken
-* Den AI-Button der Sidebar drücken
-
-### Fehler erklären
-1. Code kompilieren und Fehlermeldung im Ausgabefenster finden
-2. Cursor in die Nähe des Fehlers setzen
-3. "Fehler erklären" aufrufen
-4. Fehlermeldung (rote Zeile mit "error:") ins Eingabefeld kopieren
+Die Erweiterung kann ganz einfach in den Ai.duino-Einstellungen mit Klick auf den Deinstallieren-Button komplett entfernt werden. Sicher? Ganz GANZ sicher?   
 
 ## API Keys
 
@@ -152,8 +151,23 @@ den Pfad anzeigen lassen und in das AI.duino-Dialogfeld kopieren, wenn Claude Co
 Unterstützt werden:
 - Claude Code (Claude Plan Pro): https://www.claude.com/pricing
 - Codex CLI (ChatGPT Plus): https://chatgpt.com/#pricing (Ungetestet)  
-- Ollama: https://ollama.com/
+- Ollama: https://ollama.com/  
+- LM Studio: https://lmstudio.ai
 
+## Inhalt
+```
+AI.duino/
+Wurzelverzeichnis mit einigen Erklärdateien
+|
+├── aiduinio/
+|   Das Plguinverzeichnis für die manuelle Installation
+└── installer/
+    Verschiedene Installer und das VSIX file  
 
 ## Mitmachen
 Das wäre schön, es gibt einiges zu tun: [hier](Mitmachen)  
+
+Kaffee geht auch immer:
+
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/NikolaiRadke?style=for-the-badge&logo=github&color=ea4aaa)](https://github.com/sponsors/NikolaiRadke)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nikolairadke)
