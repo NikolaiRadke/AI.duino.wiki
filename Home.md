@@ -46,11 +46,13 @@ ein anderer Provider für die Inline Completion festgelegt werden, empfohlen wir
 Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügbar sind. Das geschieht wöchentlich. Ebenso wird
 über neue AI.duino-Versionen informiert.    
 
+
 ## Screenshots
 
-![Screenshot 1](http://www.nikolairadke.de/aiduino/screenshot1_800.png)
-![Screenshot 2](http://www.nikolairadke.de/aiduino/screenshot2_800.png)
-![Screenshot 3](http://www.nikolairadke.de/aiduino/screenshot3_800.png)
+![Screenshot 1](http://www.nikolairadke.de/aiduino/screenshot_1.png)
+![Screenshot 2](http://www.nikolairadke.de/aiduino/screenshot_2.png)
+![Screenshot 3](http://www.nikolairadke.de/aiduino/screenshot_3.png)
+
 
 ## Verwendung
 
