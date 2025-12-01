@@ -34,7 +34,7 @@ Beantwortet eine Frage mit oder ohne markiertem Code. Kontext-bezogenes Weiterfr
 
 ### KI Chat
 Mehrfache Chats wie im Browser, nur in die IDE integriert mit history-basierter Peristenz. Es kann auch Datei-Kontext
-verwendet werden.  
+verwendet werden. Alle Feature-Ausgaben können auch hier diskutiert werden.    
 
 ### Inline Completion
 Die KI macht während der Eingabe Codevorschläge bei Schlüsselwörtern wie ``` Serial. ``` und in Kommentaren, die mit ':' 
