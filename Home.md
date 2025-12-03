@@ -40,7 +40,7 @@ verwendet werden. Alle Feature-Ausgaben können auch hier diskutiert werden.
 Die KI macht während der Eingabe Codevorschläge bei Schlüsselwörtern wie ``` Serial. ``` und in Kommentaren, die mit ':' 
 enden.     
 Example: ``` // Lasse die LED dreimal blinken: ```. Anschließend *<Tab>* drücken, um den Vorschlag zu übernehmen. Es kann
-ein anderer Provider für die Inline Completion festgelegt werden, empfohlen wird **Grok**, er ist kostenfrei und sehr schnell.
+ein anderer Provider für die Inline Completion festgelegt werden, empfohlen wird **Groq**, er ist kostenfrei und sehr schnell.
 
 ### Auto-update
 Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügbar sind. Das geschieht wöchentlich. Ebenso wird
