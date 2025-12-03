@@ -3,7 +3,8 @@
 
 AI.duino integriert die API Provider **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere, Croq, Vertex, Hugging Face** und lokale **Claude Code, Codex CLI, LM Studio und Ollama** direkt in die Arduino IDE für intelligente Code-Unterstützung. AI.duino läuft auch mit VS Code. 
 Bitte immer die neueste Version verwenden, um lästigen Bugs zu entgehen.  
-
+  
+**Hinweis:**  Groq ist nicht Grok! AI.duino ist Elon-frei!  
 ## Features
 
 ### Unterstützte Sprachen
