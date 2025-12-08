@@ -13,7 +13,7 @@ Das Plugin verwendet die in den IDE Einstellungen ausgewählte Sprache. Unterst�
 Mehr Sprachen werden folgen. Nein, ich spreche nicht alle diese Sprachen. Die Sprachdateien wurden von Claude Opus 4.1 erstellt. Eigene Sprachen können leicht ergänzt werden, einfach eine entprechende xx.json im Order ```locales/``` erstellen.
 
 ### Code-Optimierung
-Wandelt blockierenden Code in non-blocking Varianten um. Beispiel: `delay()` wird durch `millis()`-basierte Implementierungen ersetzt.
+Wandelt z.B. blockierenden Code in non-blocking Varianten um. Beispiel: `delay()` wird durch `millis()`-basierte Implementierungen ersetzt.
 
 ### Code-Erklärung
 Erklärt komplexe Arduino-Befehle und Hardware-Register in verständlichem Deutsch.
