@@ -143,8 +143,8 @@ Benötigt wird ein API Key von:
 - Perplexity: https://www.perplexity.ai/settings/api (Ungetestet)
 - Cohere: https://dashboard.cohere.ai (Ungetestet)
 - Croq: https://console.groq.com/keys
-- Vertex: https://console.cloud.google.com/vertex-ai (Ungetestet)
-- Hugging Face: https://huggingface.co/settings/tokens (Ungetestet)
+- Hugging Face: https://huggingface.co/settings/tokens (Ungetestet, >=2.5.0)
+- OpenRounter: https://openrouter.ai/settings/keys (>=2.5.0)
 
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
