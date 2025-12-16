@@ -143,8 +143,10 @@ Benötigt wird ein API Key von:
 - Perplexity: https://www.perplexity.ai/settings/api (Ungetestet)
 - Cohere: https://dashboard.cohere.ai (Ungetestet)
 - Croq: https://console.groq.com/keys
-- Hugging Face: https://huggingface.co/settings/tokens (Ungetestet, >=2.5.0)
-- OpenRounter: https://openrouter.ai/settings/keys (>=2.5.0)
+- OpenRouter: https://openrouter.ai/settings/keys (>= V2.5.0)
+- Hugging Face: https://huggingface.co/settings/tokens (Ungetestet, >= V2.5.0)
+- Fireworks: https://app.fireworks.ai/login?redirectURI=%2Fsettings%2Fusers%2Fapi-keys (Ungetestet, >= V2.5.0)
+- Togehter: https://api.together.xyz/sso-signin?redirectUrl=%2Fsettings%2Fapi-keys (Ungetestet, >= V2.5.0)
 
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
