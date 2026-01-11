@@ -139,7 +139,7 @@ Benötigt wird ein API Key von:
 - Claude: https://console.anthropic.com
 - ChatGPT: https://platform.openai.com
 - Gemini: https://makersuite.google.com
-- Mistral: https://console.mistral.ai (Ungetestet)
+- Mistral: https://console.mistral.ai
 - Perplexity: https://www.perplexity.ai/settings/api (Ungetestet)
 - Cohere: https://dashboard.cohere.ai (Ungetestet)
 - Croq: https://console.groq.com/keys
