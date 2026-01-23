@@ -1,4 +1,4 @@
-![Ai.duino](http://www.nikolairadke.de/aiduino/aiduino_sidebar.png)
+![Ai.duino](http://www.nikolairadke.de/aiduino/aiduino_sidebar_2.png)
 
 
 **Navigation**
