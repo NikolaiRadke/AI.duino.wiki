@@ -1,4 +1,4 @@
-![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back.png)
+![AI.duino](http://www.nikolairadke.de/aiduino/aiduino_back_2.png)
 # 🤖 AI.duino - KI-Assistent für die Arduino IDE 2.X
 
 AI.duino integriert die API Provider **Claude, ChatGPT, Gemini, Mistral, Perplexity, Cohere und Croq**, Aggregator Dienste **OpenRouter und Hugging Face** und lokale Provider **Claude Code, Codex CLI, LM Studio und Ollama** direkt in die Arduino IDE für intelligente Code-Unterstützung. AI.duino läuft auch mit VS Code. 
