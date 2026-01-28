@@ -151,7 +151,7 @@ Benötigt wird ein API Key von:
 
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
-**Lokale Provider** brauchen keinen API Schlüssel. HTTP basierte Provider wie **Ollama** werden automatisch erkannt, prozessbasierte Provider wie **Claude Code** brauchen nur den Pfad zum Binary. Beispiel: Mit *which claude* (Linux/macOS) oder *where claude*  (Windows) den Pfad anzeigen lassen und in das AI.duino-Dialogfeld kopieren, wenn Claude Code ausgewählt wird.   
+**Lokale Provider** brauchen keinen API Schlüssel. HTTP basierte Provider wie **Ollama** werden automatisch erkannt, prozessbasierte Provider wie **Claude Code** brauchen nur den Pfad zum Binary. Beispiel: Mit ```which claude``` (Linux/macOS) oder ```where claude```  (Windows) den Pfad anzeigen lassen und in das AI.duino-Dialogfeld kopieren, wenn Claude Code ausgewählt wird.   
 
 Unterstützt werden:
 - Claude Code (Claude Plan Pro): https://www.claude.com/pricing
