@@ -100,6 +100,7 @@ aiduino/
         ├── core/
         ├── features/
         |   ├── inlineCompletion/
+        |   └── chat/
         ├── localProviders/
         |   ├── httpProviders/
         |   └── processProviders/
