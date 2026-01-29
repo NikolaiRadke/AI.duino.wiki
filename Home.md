@@ -99,8 +99,7 @@ aiduino/
         ├── config/
         ├── core/
         ├── features/
-        |   ├── inlineCompletion/
-        |   └── chat/
+        |   └── inlineCompletion/
         ├── localProviders/
         |   ├── httpProviders/
         |   └── processProviders/
