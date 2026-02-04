@@ -178,4 +178,4 @@ Kaffee geht auch immer:
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nikolairadke)
 
 ## AI.duino in der Make
-[Schimpfolino im Make Magazin](Make)  
+In Make 01/2026 ist ein großer Artikel zu [AI.duino](Make).    
