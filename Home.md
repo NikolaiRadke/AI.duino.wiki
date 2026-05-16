@@ -47,13 +47,11 @@ ein anderer Provider für die Inline Completion festgelegt werden, empfohlen wir
 Die Providereinstellungen werden automatisch aktualisiert, sobald neue Verfügbar sind. Das geschieht wöchentlich. Ebenso wird
 über neue AI.duino-Versionen informiert.    
 
+## Screenshots (V2.6.1)
 
-## Screenshots
-
-![Screenshot 1](http://www.nikolairadke.de/aiduino/screenshot_1_1.png)
-![Screenshot 2](http://www.nikolairadke.de/aiduino/screenshot_2_1.png)
-![Screenshot 3](http://www.nikolairadke.de/aiduino/screenshot_3_1.png)
-
+![Screenshot 1](http://www.nikolairadke.de/aiduino/screenshot_1_2.png)
+![Screenshot 2](http://www.nikolairadke.de/aiduino/screenshot_2_2.png)
+![Screenshot 3](http://www.nikolairadke.de/aiduino/screenshot_3_2.png)
 
 ## Verwendung
 
@@ -89,23 +87,6 @@ chmod +x install_aiduino_macos.sh
 ### Manuelle Installation
 
 Allen Dateien und Ordnern Leserechte geben. Kopiere den vorbereiteten Ordner `aiduino` in das Plugin-Verzeichnis der Arduino IDE.
-Der Ordner muss folgende Struktur haben:
-```
-aiduino/
-└── extension/
-    ├── icons/ 
-    ├── locales/
-    └── out/
-        ├── config/
-        ├── core/
-        ├── features/
-        |   └── inlineCompletion/
-        ├── localProviders/
-        |   ├── httpProviders/
-        |   └── processProviders/
-        └── utils/
-            └── panels/
-```
 
 #### Windows
 ```
@@ -150,13 +131,17 @@ Benötigt wird ein API Key von:
 
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
-**Lokale Provider** brauchen keinen API Schlüssel. HTTP basierte Provider wie **Ollama** werden automatisch erkannt, prozessbasierte Provider wie **Claude Code** brauchen nur den Pfad zum Binary. Beispiel: Mit ```which claude``` (Linux/macOS) oder ```where claude```  (Windows) den Pfad anzeigen lassen und in das AI.duino-Dialogfeld kopieren, wenn Claude Code ausgewählt wird.   
 
-Unterstützt werden:
-- Claude Code (Claude Plan Pro): https://www.claude.com/pricing
-- Codex CLI (ChatGPT Plus): https://chatgpt.com/#pricing (Ungetestet)  
-- Ollama: https://ollama.com/  
-- LM Studio: https://lmstudio.ai
+**Agentic Coding** benötigt die Installtion eines Prozess Providers:
+- Claude Code: https://code.claude.com/docs
+- Codex CLI (ChatGPT): https://github.com/openai/codex
+- Mistral Vibe: https://docs.mistral.ai/mistral-vibe/introduction
+- OpenCode: https://opencode.ai/docs/
+- Gemini CLI: https://geminicli.com/docs/get-started/authentication/
+- Groq Code: https://github.com/NikolaiRadke/groq-code-cli
+- Ollama: https://ollama.com/
+
+**Lokale Provider** brauchen keinen API Schlüssel. HTTP basierte Provider wie **Ollama** werden automatisch erkannt, prozessbasierte Provider wie **Claude Code** brauchen nur den Pfad zum Binary. Beispiel: Mit ```which claude``` (Linux/macOS) oder ```where claude```  (Windows) den Pfad anzeigen lassen und in das AI.duino-Dialogfeld kopieren, wenn Claude Code ausgewählt wird.   
 
 ## Inhalt
 ```
