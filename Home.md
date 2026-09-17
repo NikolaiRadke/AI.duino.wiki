@@ -164,3 +164,4 @@ Kaffee geht auch immer:
 
 ## AI.duino in der Make
 In Make 1/2026 ist ein großer Artikel zu [AI.duino](Make).    
+In Make 5/2026 ist wieder ein großer Artikel zu [AI.duino](Make).    
