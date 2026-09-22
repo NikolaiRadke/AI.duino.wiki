@@ -108,6 +108,7 @@ Bei einigen Linux-Distributionen ist standardmäßig keine Emoji-Schriftart inst
 * Debian/Ubuntu/Mint: `sudo apt install fonts-noto-color-emoji`
 * Fedora: `sudo dnf install google-noto-color-emoji-fonts`
 * Arch: `sudo pacman -S noto-fonts-emoji`
+* openSUSE: `sudo zypper install noto-coloremoji-fonts`  
 
 Anschließend die Arduino IDE neu starten.  
   
