@@ -103,7 +103,14 @@ C:\Program Files\Arduino IDE\resources\app\plugins\
 /usr/share/arduino/resources/app/plugins/
 # oder
 ~/.local/share/arduino-ide/resources/app/plugins/
-```
+```  
+Bei einigen Linux-Distributionen ist standardmäßig keine Emoji-Schriftart installiert. Fehlen die Icons, muss sie nachinstalliert werden:
+* Debian/Ubuntu/Mint: `sudo apt install fonts-noto-color-emoji`
+* Fedora: `sudo dnf install google-noto-color-emoji-fonts`
+* Arch: `sudo pacman -S noto-fonts-emoji`
+
+Anschließend die Arduino IDE neu starten.  
+  
 ## Deinstallation
 
 Die Erweiterung kann ganz einfach in den Ai.duino-Einstellungen mit Klick auf den Deinstallieren-Button komplett entfernt werden. Sicher? Ganz GANZ sicher?   
