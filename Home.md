@@ -10,7 +10,7 @@ Bitte immer die neueste Version verwenden, um lästigen Bugs zu entgehen.
 ### Unterstützte Sprachen
 Das Plugin verwendet die in den IDE Einstellungen ausgewählte Sprache. Unterstützt werden:  
 **bg, bs, cs, da, de, el, en, es, et, fi, fr, hr, hu, is, it, ja, ko, lt, lv, mk, mt, nl, no, pl, pt, ro, sk, sl, sq, sr, sv, tr, uk, zh**.    
-Mehr Sprachen werden folgen. Nein, ich spreche nicht alle diese Sprachen. Die Sprachdateien wurden von Claude Opus 4.1 erstellt. Eigene Sprachen können leicht ergänzt werden, einfach eine entprechende xx.json im Order ```locales/``` erstellen.
+Mehr Sprachen werden folgen. Nein, ich spreche nicht alle diese Sprachen. Die Sprachdateien wurden von Claude Opus 4.1 erstellt. Eigene Sprachen können leicht ergänzt werden, einfach eine entsprechende xx.json im Order ```locales/``` erstellen.
 
 ### Code-Optimierung
 Wandelt z.B. blockierenden Code in non-blocking Varianten um. Beispiel: `delay()` wird durch `millis()`-basierte Implementierungen ersetzt.
@@ -34,7 +34,7 @@ Beantwortet eine Frage mit oder ohne markiertem Code. Kontext-bezogenes Weiterfr
 - Timing-Analyse
 
 ### KI Chat
-Mehrfache Chats wie im Browser, nur in die IDE integriert mit history-basierter Peristenz. Es kann auch Datei-Kontext
+Mehrfache Chats wie im Browser, nur in die IDE integriert mit history-basierter Persistenz. Es kann auch Datei-Kontext
 verwendet werden. Alle Feature-Ausgaben können auch hier diskutiert werden.    
 
 ### Inline Completion
@@ -121,7 +121,7 @@ Die Erweiterung kann ganz einfach in den Ai.duino-Einstellungen mit Klick auf de
 
 AI.duino kommuniziert mit den KIs über deren APIs. Es ist unmöglich, auf das Webinterface zuzugreifen,
 daher ist ein API key zwingend **notwendig**. Wer bereits einen monatlich bezahlten Account hat,
-benötigt (*uff*) ebenfalls einen zustätzlichen Key für etwa **5$**, was aber wirklich sehr lange reicht.  
+benötigt (*uff*) ebenfalls einen zusätzlichen Key für etwa **5$**, was aber wirklich sehr lange reicht.  
   
 Zum Testen eignen sich **Groq** und **Gemini**: Sie bieten ein freies Kontingent zur API-Nutzung **gratis**.  
   
@@ -141,7 +141,7 @@ Benötigt wird ein API Key von:
 Die Schlüssel werden lokal gespeichert und nicht übertragen.
 
 
-**Agentic Coding** benötigt die Installtion eines Prozess Providers:
+**Agentic Coding** benötigt die Installation eines Prozess Providers:
 - Claude Code: https://code.claude.com/docs
 - Codex CLI (ChatGPT): https://github.com/openai/codex
 - Mistral Vibe: https://docs.mistral.ai/mistral-vibe/introduction
@@ -157,7 +157,7 @@ Die Schlüssel werden lokal gespeichert und nicht übertragen.
 AI.duino/
 Wurzelverzeichnis mit einigen Erklärdateien
 |
-├── aiduinio/
+├── aiduino/
 |   Das Plguinverzeichnis für die manuelle Installation
 └── installer/
     Verschiedene Installer und das VSIX file  
